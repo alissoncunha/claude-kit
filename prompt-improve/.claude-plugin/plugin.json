@@ -1,0 +1,8 @@
+{
+  "name": "prompt-improve",
+  "description": "UserPromptSubmit hook que faz o Claude mostrar uma versão melhorada do seu prompt antes de responder (transparent prompt-improve).",
+  "version": "0.1.0",
+  "author": {
+    "name": "Alisson Cunha"
+  }
+}

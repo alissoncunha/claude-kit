@@ -1,0 +1,13 @@
+{
+  "name": "alisson-claude-plugins",
+  "owner": {
+    "name": "Alisson Cunha"
+  },
+  "plugins": [
+    {
+      "name": "prompt-improve",
+      "source": "./prompt-improve",
+      "description": "UserPromptSubmit hook que faz o Claude mostrar uma versão melhorada do seu prompt antes de responder (transparent prompt-improve)."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "description": "Transparent prompt-improve: show an improved version of every user prompt before answering.",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/prompt-improve.sh\""
+          }
+        ]
+      }
+    ]
+  }
+}
