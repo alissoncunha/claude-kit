@@ -8,11 +8,11 @@ Then answers based on that improved version. Trivial prompts get `_(sem alteraç
 
 ## Install
 
-Part of the [`alisson-claude-plugins`](../) marketplace:
+Part of the [`alisson-claude-kit`](../) marketplace:
 
 ```bash
-/plugin marketplace add alissoncunha/claude-plugins
-/plugin install prompt-improve@alisson-claude-plugins
+/plugin marketplace add alissoncunha/claude-kit
+/plugin install prompt-improve@alisson-claude-kit
 ```
 
 ## How it works

@@ -1,17 +1,17 @@
-# alisson-claude-plugins
+# alisson-claude-kit
 
 Personal marketplace of [Claude Code](https://claude.com/claude-code) plugins — hooks, skills, and workflows I've built for myself and decided to share.
 
 ## Install the marketplace
 
 ```bash
-/plugin marketplace add alissoncunha/claude-plugins
+/plugin marketplace add alissoncunha/claude-kit
 ```
 
 Then browse & install:
 
 ```bash
-/plugin install <plugin-name>@alisson-claude-plugins
+/plugin install <plugin-name>@alisson-claude-kit
 ```
 
 Or run `/plugin` to pick from the menu.
@@ -25,7 +25,7 @@ Or run `/plugin` to pick from the menu.
 Useful for catching ambiguity before it turns into wrong tool calls or wrong code.
 
 ```bash
-/plugin install prompt-improve@alisson-claude-plugins
+/plugin install prompt-improve@alisson-claude-kit
 ```
 
 ## Adding a new plugin to this marketplace
