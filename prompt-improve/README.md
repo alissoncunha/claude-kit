@@ -8,13 +8,15 @@ Then answers based on that improved version. Trivial prompts get `_(sem alteraç
 
 ## Skip character
 
-Start your prompt with `\` (backslash) to skip the improve block for that turn:
+Start your prompt with `*` (asterisk) to skip the improve block for that turn:
 
 ```text
-\just answer me directly
+*just answer me directly
 ```
 
-The hook detects the leading `\`, instructs Claude to omit the `> **Prompt melhorado:** ...` block, and to ignore the `\` itself when reading the prompt. Useful for quick follow-ups, one-word replies, or anything where the block would just be noise.
+The hook detects the leading `*`, instructs Claude to omit the `> **Prompt melhorado:** ...` block, and to ignore the `*` itself when reading the prompt. Useful for quick follow-ups, one-word replies, or anything where the block would just be noise.
+
+Note: prompts that legitimately start with `*` (e.g. markdown bullet lists, emphasis) will trigger skip — keep that in mind when pasting markdown.
 
 ## Install
 
@@ -27,7 +29,7 @@ Part of the [`alisson-claude-kit`](../) marketplace:
 
 ## How it works
 
-A `UserPromptSubmit` hook ships JSON with `hookSpecificOutput.additionalContext` on every prompt submission. The injected context instructs Claude to prefix its response with the `> **Prompt melhorado:** ...` block — unless the prompt starts with `\`, in which case a different (skip) instruction is injected instead. Pure bash + `jq` + the Claude Code hook schema. No network calls.
+A `UserPromptSubmit` hook ships JSON with `hookSpecificOutput.additionalContext` on every prompt submission. The injected context instructs Claude to prefix its response with the `> **Prompt melhorado:** ...` block — unless the prompt starts with `*`, in which case a different (skip) instruction is injected instead. Pure bash + `jq` + the Claude Code hook schema. No network calls.
 
 See [`hooks/prompt-improve.sh`](hooks/prompt-improve.sh) for the exact instruction.
 

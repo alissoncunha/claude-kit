@@ -9,9 +9,9 @@ set -euo pipefail
 
 prompt="$(jq -r '.prompt // ""')"
 
-if [[ "$prompt" == \\* ]]; then
+if [[ "${prompt:0:1}" == "*" ]]; then
   cat <<'EOF'
-{"hookSpecificOutput":{"hookEventName":"UserPromptSubmit","additionalContext":"INSTRUÇÃO (prompt-improve — modo skip ativado):\n\nO prompt do usuário começa com `\\` (barra invertida), que é o caractere de skip do plugin prompt-improve.\n\n- NÃO inicie a resposta com o bloco `> **Prompt melhorado:** ...`.\n- Trate o prompt como se o `\\` inicial não existisse (ignore-o).\n- Responda normalmente."}}
+{"hookSpecificOutput":{"hookEventName":"UserPromptSubmit","additionalContext":"INSTRUÇÃO (prompt-improve — modo skip ativado):\n\nO prompt do usuário começa com `*` (asterisco), que é o caractere de skip do plugin prompt-improve.\n\n- NÃO inicie a resposta com o bloco `> **Prompt melhorado:** ...`.\n- Trate o prompt como se o `*` inicial não existisse (ignore-o).\n- Responda normalmente."}}
 EOF
   exit 0
 fi

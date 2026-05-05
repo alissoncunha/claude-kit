@@ -20,7 +20,7 @@ Or run `/plugin` to pick from the menu.
 
 ### [`prompt-improve`](./prompt-improve)
 
-`UserPromptSubmit` hook — Claude begins every response with a `> **Prompt melhorado:** ...` block showing a clarified version of your prompt, then answers based on it. Trivial prompts are passed through unchanged. Start a prompt with `\` to skip the block for that turn.
+`UserPromptSubmit` hook — Claude begins every response with a `> **Prompt melhorado:** ...` block showing a clarified version of your prompt, then answers based on it. Trivial prompts are passed through unchanged. Start a prompt with `*` to skip the block for that turn.
 
 Useful for catching ambiguity before it turns into wrong tool calls or wrong code.
 
@@ -47,7 +47,7 @@ Useful for catching ambiguity before it turns into wrong tool calls or wrong cod
 ## Contributors
 
 - Alisson Cunha — owner / maintainer
-- [pavanatti](https://github.com/pavanatti) — `prompt-improve` skip character (`\`)
+- [pavanatti](https://github.com/pavanatti) — `prompt-improve` skip character (`*`)
 
 ## License
 
